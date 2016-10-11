@@ -2,7 +2,7 @@
 
 En esta sección se cubre el uso básico del IDE
 
-Este tutorial esta basado en el paquete instalable que se puede descargar desde [mi dropbox](https://dl.dropboxusercontent.com/content_link/NTTKh8h0Xe5KlWOSkYoLGwyZzC9nQrYW2bsOAWNqqieT90WgsguUl67j3raIqUgP/file?dl=1)
+Este tutorial esta basado en el paquete instalable que se puede descargar desde [mi dropbox (archivo EXE de 85MB)](https://dl.dropboxusercontent.com/content_link/NTTKh8h0Xe5KlWOSkYoLGwyZzC9nQrYW2bsOAWNqqieT90WgsguUl67j3raIqUgP/file?dl=1)
 
 ## Principio de operación
 
