@@ -14,3 +14,5 @@ Esto permite escribir proyectos desde un archivo Makefile plano haciendo uso de 
 
 ## Pantalla principal
 
+![Main Window](https://raw.githubusercontent.com/martinribelotta/embedded-ide/master/docs/images/main-window-0001.png)
+
