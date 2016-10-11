@@ -16,3 +16,11 @@ Esto permite escribir proyectos desde un archivo Makefile plano haciendo uso de 
 
 ![Main Window](https://raw.githubusercontent.com/martinribelotta/embedded-ide/master/docs/images/main-window-0001.png)
 
+La ventana principal se divide en:
+
+  - Barra de herramientas: Da acceso a las acciones basicas del IDE como crear un proyecto, configurar el entorno o salir.
+  - Explorador de proyecto: Muestra los archivos en la carpeta del proyecto, esto es, el directorio donde se contiene el Makefile principal
+  - Área de objetivos del Makefile: Aqui aparecen todos los posibles objetivos en el Makefile. Dependiendo de como este hecho el Makefile apareceran mas o menos opciones, pero lo usual es que exista al menos una opción "all" y otra "clean" que por lo general, construyen el proyecto y lo limpian respectivamente. Tambien pueden aparecer opciones como "program" "erase", "download", etc. dependiendo de como se haya creado el Makefile del proyecto.
+  - Salida del compilador: En esta ventana se muestra la salida de los comandos ejecutados a travez de un doble click en alguno de los objetivos mostrados en "Área de objetivos". Se muestra en verde la salida estandar de los comandos y en rojo  la salida de errores.
+  - Área de ventana de edición: En este sector se abren los editores de los distintos archivos.
+
