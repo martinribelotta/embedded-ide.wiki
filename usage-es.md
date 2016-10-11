@@ -26,3 +26,17 @@ La ventana principal se divide en:
 
 Una imagen mas detallada se puede ver a continuación:
 ![main window detail](https://raw.githubusercontent.com/martinribelotta/embedded-ide/master/docs/images/main-window-0002.png)
+
+### Barra de herramientas
+
+![toolbar](https://raw.githubusercontent.com/martinribelotta/embedded-ide/master/docs/images/toolbar.png)
+
+  - New project: Permite crear un nuevo proyecto desde templates
+  - Open project: Abre un proyecto Makefile. Un proyecto Makefile, es, efectivamente, un archivo de nombre Makefile y su carpeta contenedora
+  - Export project: Permite generar un proyecto de template a partir del proyecto actualmente en uso
+  - Close current project: Cierra el proyecto actual
+  - Save All Files: Permite guardar todos los archivos modificados que estén abiertos en las pestañas de edición
+  - Configure: Accede al dialogo de configuración
+  - Help: Muestra el dialogo de "Acerca de..." con información de la versión y la fecha de compilación
+  - Exit: Cierra el programa
+
