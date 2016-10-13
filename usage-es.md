@@ -2,7 +2,7 @@
 
 En esta sección se cubre el uso básico del IDE
 
-Este tutorial esta basado en el paquete instalable que se puede descargar desde [mi dropbox (archivo EXE de 85MB)](https://www.dropbox.com/s/6mso1b9d6ixc6zs/embedded-ide-installer-0.1.exe?dl=0)
+Este tutorial esta basado en el paquete instalable que se puede descargar [el instalador de la versión 0.1.1 (archivo EXE de 85MB)](https://www.dropbox.com/s/i8lyroov2nzsqmy/embedded-ide-installer-0.1.1.exe?dl=0)
 
 ## Principio de operación
 
