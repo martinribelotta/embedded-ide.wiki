@@ -2,7 +2,7 @@
 
 Debido a que openocd usa un método de acceso especial a la interfaz de programación del FTDI, debe instalarse un driver especial para poder usarla en win32/64.
 
-Para esto, se provee de una utilidad gráfica creada por VisualGDB llamada UsbDriverTools.
+Para esto, se provee de una utilidad gráfica creada por [VisualGDB llamada UsbDriverTools](http://visualgdb.com/UsbDriverTool/).
 
 Esta utilidad, permite cambiar los drivers por defecto del FTDI a los requeridos por openOCD.
 
