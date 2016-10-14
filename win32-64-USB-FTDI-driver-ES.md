@@ -10,7 +10,7 @@ Esta utilidad, permite cambiar los drivers por defecto del FTDI a los requeridos
 
 1. Conecte la placa EDU-CIAA-NXP a través del conector miniUSB marcado como DEBUG
 2. Ejecuta la utilidad que se encuentra en <Directorio de instsalación>\oocd\drivers\UsbDriverTool.exe, donde <Directorio de instalación es usualmente `C:\Program Files` o `C:\Program Files (x86)` en sistemas de 64 bits)
-3. En la ventana de la utilidad, seleccionar el dispositivo `USB Serial Converter A` con VID/PID=0403/6010
+3. En la ventana de la utilidad, seleccionar el dispositivo `USB Serial Converter A` con Vendor ID 0403 y Product ID 6010
 4. Con el botón derecho, seleccionar la opción ''Install WinUSB'' tal como se muestra en la siguiente imagen:
 ![WinUSB installer](https://raw.githubusercontent.com/martinribelotta/embedded-ide-builder/master/docs/UsbDriverTools-01.png)
 5. Si el driver esta correctamente instalado, la interfaz USB debe mostrarse como en la siguiente figura, junto al mensaje ''USB Serial Converter A (WinUSB)''
