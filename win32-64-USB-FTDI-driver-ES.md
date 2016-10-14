@@ -14,5 +14,5 @@ Esta utilidad, permite cambiar los drivers por defecto del FTDI a los requeridos
 4. Con el botón derecho, seleccionar la opción ''Install WinUSB'' tal como se muestra en la siguiente imagen:
 ![WinUSB installer](https://raw.githubusercontent.com/martinribelotta/embedded-ide-builder/master/docs/UsbDriverTools-01.png)
 5. Si el driver esta correctamente instalado, la interfaz USB debe mostrarse como en la siguiente figura, junto al mensaje ''USB Serial Converter A (WinUSB)''
-https://raw.githubusercontent.com/martinribelotta/embedded-ide-builder/master/docs/UsbDriverTools-02.png
+![WinUSB instaled](https://raw.githubusercontent.com/martinribelotta/embedded-ide-builder/master/docs/UsbDriverTools-02.png)
 
