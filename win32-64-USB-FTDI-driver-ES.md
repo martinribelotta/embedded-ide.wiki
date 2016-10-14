@@ -18,7 +18,7 @@ Esta utilidad, permite cambiar los drivers por defecto del FTDI a los requeridos
 
 ## Eventuales problemas
 
-Debido a que windows ~~es una puta mierda que no entiende nada de drivers~~ tiene problemas al mantener el seguimiento de los dispositivos a los que se le sobrescribe el driver de fabrica con uno personalizado, pueden encontrarse varios problemas conocidos:
+Debido a que windows ~~es una puta mierda que no puede manejar bien ningún driver~~ tiene problemas al mantener el seguimiento de los dispositivos a los que se le sobrescribe el driver de fabrica con uno personalizado, pueden encontrarse varios problemas conocidos:
 
  - Al cambiar el dispositivo de bahía USB debe instalarse nuevamente el driver
  - Si se conecta detrás de un HUB usb de mala calidad, puede que deba reinstalar el driver cada vez que conecta el dispositivo pues windows no recordará la posición de este aguas abajo del HUB
