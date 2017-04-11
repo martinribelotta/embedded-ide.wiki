@@ -17,3 +17,16 @@ The main windows is composed by:
 
 ![image](https://cloud.githubusercontent.com/assets/692175/24924539/8255b63a-1ecb-11e7-83ef-096cca2adb44.png)
 
+The main menu is composed by multiple buttons and recent project history view:
+![image](https://cloud.githubusercontent.com/assets/692175/24924803/701f31c0-1ecc-11e7-9542-4cd5a7a14b72.png)
+
+### New Project
+When new project is selected, a template creation dialog is opened:
+
+![image](https://cloud.githubusercontent.com/assets/692175/24924834/9a85241a-1ecc-11e7-90da-ac08d53ee47a.png)
+
+In this window, you can select:
+  - Project name (the name of directory containing Makefile)
+  - The destination directory (by default, project workspace location)
+  - Template of project (with the required parameters depend on template configuration)
+
