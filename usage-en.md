@@ -9,7 +9,7 @@ Embedded-IDE is based on Makefile system and other command line tools common in 
 The program is basically an editor with tabs and file navigator. Additionally, the IDE provide a target discover for Makefile project and target trigger view.
 
 A major design guidelines are:
-  - All project related configuration is made in text files
+  - Prefer text configuration instread of GUI configuration
   - The project know how to build and provide interface for it
   - Command line tools are good thing, use them with profusion
   - More inteligence is less usefull. Make functionallity stupid and slim
