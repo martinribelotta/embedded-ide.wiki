@@ -1,7 +1,9 @@
 Welcome to the embedded-ide wiki!
 
-[[IDE Usage ES|usage-es]]
+[[IDE Usage (EN)|usage-en]]
 
-[[win32 64 USB FTDI driver ES]]
+[[IDE Usage (ES)|usage-es]]
 
-[[Configuration ES]]
+[[win32 64 USB FTDI driver (ES)|win32 64 USB FTDI driver ES]]
+
+[[Configuration (ES)|Configuration ES]]
