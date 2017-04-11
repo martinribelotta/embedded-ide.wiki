@@ -8,6 +8,24 @@ Embedded-IDE is based on Makefile system and other command line tools common in 
 
 The program is basically an editor with tabs and file navigator. Additionally, the IDE provide a target discover for Makefile project and target trigger view.
 
+A major design guidelines are:
+  - All project related configuration is made in text files
+  - The project know how to build and provide interface for it
+  - Command line tools are good thing, use them with profusion
+  - More inteligence is less usefull. Make functionallity stupid and slim
+  - Autocomplete is only a choice, cannot replace code typing
+  - The best project database is the filesystem
+  - Make know how to do it, let be it
+
+Concretelly the IDE use various tools to provide some services:
+  - Make and makefile as main project system
+  - diff and patch as export/import system
+  - Moustache template system
+  - ctags indexing
+  - clang code completion
+  - Makefile discover of targets and compiler parameters (used in clang completion)
+
+## Main Window
 The main windows is composed by:
   - Project toolbar: with project related basic actions and main menu
   - Project explorer: File viewer with root in Makefile directory
