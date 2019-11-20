@@ -1,6 +1,6 @@
 Welcome to the embedded-ide wiki!
 
-[[Compile IDE from zero (ES)]]
+[[Compile IDE from zero (ES): Debian/Ubuntu edition]]
 
 [[IDE Usage (EN)|usage-en]]
 
