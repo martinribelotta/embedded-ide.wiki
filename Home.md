@@ -1,5 +1,7 @@
 Welcome to the embedded-ide wiki!
 
+[[Compile IDE from zero (ES)]]
+
 [[IDE Usage (EN)|usage-en]]
 
 [[IDE Usage (ES)|usage-es]]
